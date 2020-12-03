@@ -1,6 +1,9 @@
 Welcome to the node-express-mongo-server wiki!
 
 
+npm install mongodb --save -- install mongodb and save config in package-lock.json
+npm install assert --save -- install assert and save config in package-lock.json
+
 open a command line to start mongo server  
     `mongod --dbpath=data -- telling mongod that 'data' is the folder where database will be saved`  
 
