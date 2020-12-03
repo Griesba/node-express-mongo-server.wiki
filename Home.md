@@ -7,7 +7,7 @@ open a command line to start mongo server
 in another terminal, connect to server  
     `mongo -- connect to the mongod server`  
     `db -- show the curent database`  
-    `user confusion -- create new database 'confusion' is the name of the new database`  
+    `use confusion -- create new database 'confusion' is the name of the new database`  
     `db.help() -- print help`   
     `db.find() -- show database collection `   
     `db.dishes.insert({name: "Pizza", description: "Squeezy pizza"}); -- create a collection namend "dishes" and insert`  
