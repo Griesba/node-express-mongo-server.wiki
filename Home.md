@@ -18,3 +18,8 @@ in another terminal, connect to server
     `db.dished.find().pretty() -- print a pretty json`  
     `var id = new ObjectId() -- create custom ID`  
     `id.getTimestamp() -- return the creation timestamp off the id`  
+
+
+### ODM: Object Data Model
+Mongoose is an ORM that brings structure to all the mongoDB document through schema.  
+Mongoose schema define fields and types of the document.  
