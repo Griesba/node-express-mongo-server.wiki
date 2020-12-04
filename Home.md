@@ -23,3 +23,4 @@ in another terminal, connect to server
 ### ODM: Object Data Model
 Mongoose is an ORM that brings structure to all the mongoDB document through schema.  
 Mongoose schema define fields and types of the document.  
+`npm install mongoose --save`
