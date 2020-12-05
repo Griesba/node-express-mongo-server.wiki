@@ -24,3 +24,8 @@ in another terminal, connect to server
 Mongoose is an ORM that brings structure to all the mongoDB document through schema.  
 Mongoose schema define fields and types of the document.  
 `npm install mongoose --save`
+
+## Express Rest-server generation
+In the project folder run 
+`express rest-server`
+new folder will be generated named **rest-server**  
