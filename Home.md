@@ -29,3 +29,9 @@ Mongoose schema define fields and types of the document.
 In the project folder run 
 `express rest-server`
 new folder will be generated named **rest-server**  
+
+## Starting server methods
+to start basic-auth server run  
+`node server`  
+to start rest-server run  
+`npm server`  
