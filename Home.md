@@ -37,5 +37,6 @@ to start rest-server run
 `npm server`  
 
 ## Session
-Session can be used with basic authentication or Express session.  
+Session can be used with **Cookie parser** or **Express session**.  
+
 Session is based on cookies. The sever has a secret key that it used to sign cookies. They will be sent to the client at the first connection and client will associate them to all request sent to the server. The server make sure on each request that the cookies is still valid by checking compatibility with the secret key.
