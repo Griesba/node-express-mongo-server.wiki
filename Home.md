@@ -40,3 +40,11 @@ to start rest-server run
 Session can be used with **Cookie parser** or **Express session**.  
 
 Session is based on cookies. The sever has a secret key that it used to sign cookies. They will be sent to the client at the first connection and client will associate them to all request sent to the server. The server make sure on each request that the cookies is still valid by checking compatibility with the secret key.
+
+### HTTPS config
+generate private key  
+`openssl genrsa 1024 > private.key`  
+generate csr certificate  
+`openssl req -new -key private.key -out cert.csr`  
+generate certificate to be user for HTTPS server    
+`openssl x509 -req -in cert.csr -signkey private.key -out certificate.pem`
